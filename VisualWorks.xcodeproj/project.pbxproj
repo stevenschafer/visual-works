@@ -1,0 +1,754 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		19B64193BAC04B465FBFAF8D /* RealESRGAN.mlpackage in Sources */ = {isa = PBXBuildFile; fileRef = 3553413684DC3CFB81BF4BAA /* RealESRGAN.mlpackage */; };
+		AB10000000000000000A0008 /* DCGAN.mlpackage in Sources */ = {isa = PBXBuildFile; fileRef = E4CF4263922AD5EEA11E61FE /* DCGAN.mlpackage */; };
+		AB10000000000000000A0009 /* RealESRGAN.mlpackage in Sources */ = {isa = PBXBuildFile; fileRef = 3553413684DC3CFB81BF4BAA /* RealESRGAN.mlpackage */; };
+		AB10000000000000000A000A /* VisualWorksWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = AB10000000000000000A0002 /* VisualWorksWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		AFDF499FA3F9CC1C00D3107F /* DCGAN.mlpackage in Sources */ = {isa = PBXBuildFile; fileRef = E4CF4263922AD5EEA11E61FE /* DCGAN.mlpackage */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		24E86A9C2FBA589900306503 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 24E86A842FBA589800306503 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 24E86A8B2FBA589800306503;
+			remoteInfo = VisualWorks;
+		};
+		24E86AA62FBA589900306503 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 24E86A842FBA589800306503 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 24E86A8B2FBA589800306503;
+			remoteInfo = VisualWorks;
+		};
+		AB10000000000000000A0006 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 24E86A842FBA589800306503 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AB10000000000000000A0001;
+			remoteInfo = VisualWorksWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		AB10000000000000000A000B /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				AB10000000000000000A000A /* VisualWorksWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		24E86A8C2FBA589800306503 /* VisualWorks.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = VisualWorks.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		24E86A9B2FBA589900306503 /* VisualWorksTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = VisualWorksTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		24E86AA52FBA589900306503 /* VisualWorksUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = VisualWorksUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		3553413684DC3CFB81BF4BAA /* RealESRGAN.mlpackage */ = {isa = PBXFileReference; lastKnownFileType = wrapper.coremlpackage; name = RealESRGAN.mlpackage; path = Models/RealESRGAN.mlpackage; sourceTree = SOURCE_ROOT; };
+		AB10000000000000000A0002 /* VisualWorksWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = VisualWorksWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		E4CF4263922AD5EEA11E61FE /* DCGAN.mlpackage */ = {isa = PBXFileReference; lastKnownFileType = wrapper.coremlpackage; name = DCGAN.mlpackage; path = Models/DCGAN.mlpackage; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		24E86A8E2FBA589800306503 /* VisualWorks */ = {isa = PBXFileSystemSynchronizedRootGroup; path = VisualWorks; sourceTree = "<group>"; };
+		24E86A9E2FBA589900306503 /* VisualWorksTests */ = {isa = PBXFileSystemSynchronizedRootGroup; path = VisualWorksTests; sourceTree = "<group>"; };
+		24E86AA82FBA589900306503 /* VisualWorksUITests */ = {isa = PBXFileSystemSynchronizedRootGroup; path = VisualWorksUITests; sourceTree = "<group>"; };
+		AB10000000000000000A000C /* VisualWorksWidget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				AB10000000000000000A0010 /* PBXFileSystemSynchronizedBuildFileExceptionSet */,
+			);
+			path = VisualWorksWidget;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		AB10000000000000000A0010 /* PBXFileSystemSynchronizedBuildFileExceptionSet */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = AB10000000000000000A0001 /* VisualWorksWidget */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		24E86A892FBA589800306503 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		24E86A982FBA589900306503 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		24E86AA22FBA589900306503 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AB10000000000000000A0004 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		24E86A832FBA589800306503 = {
+			isa = PBXGroup;
+			children = (
+				24E86A8E2FBA589800306503 /* VisualWorks */,
+				AB10000000000000000A000C /* VisualWorksWidget */,
+				24E86A9E2FBA589900306503 /* VisualWorksTests */,
+				24E86AA82FBA589900306503 /* VisualWorksUITests */,
+				24E86A8D2FBA589800306503 /* Products */,
+				E4CF4263922AD5EEA11E61FE /* DCGAN.mlpackage */,
+				3553413684DC3CFB81BF4BAA /* RealESRGAN.mlpackage */,
+			);
+			sourceTree = "<group>";
+		};
+		24E86A8D2FBA589800306503 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				24E86A8C2FBA589800306503 /* VisualWorks.app */,
+				24E86A9B2FBA589900306503 /* VisualWorksTests.xctest */,
+				24E86AA52FBA589900306503 /* VisualWorksUITests.xctest */,
+				AB10000000000000000A0002 /* VisualWorksWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		24E86A8B2FBA589800306503 /* VisualWorks */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 24E86AAF2FBA589900306503 /* Build configuration list for PBXNativeTarget "VisualWorks" */;
+			buildPhases = (
+				24E86A882FBA589800306503 /* Sources */,
+				24E86A892FBA589800306503 /* Frameworks */,
+				24E86A8A2FBA589800306503 /* Resources */,
+				AB10000000000000000A000B /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AB10000000000000000A0007 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				24E86A8E2FBA589800306503 /* VisualWorks */,
+			);
+			name = VisualWorks;
+			packageProductDependencies = (
+			);
+			productName = VisualWorks;
+			productReference = 24E86A8C2FBA589800306503 /* VisualWorks.app */;
+			productType = "com.apple.product-type.application";
+		};
+		AB10000000000000000A0001 /* VisualWorksWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AB10000000000000000A000F /* Build configuration list for PBXNativeTarget "VisualWorksWidget" */;
+			buildPhases = (
+				AB10000000000000000A0003 /* Sources */,
+				AB10000000000000000A0004 /* Frameworks */,
+				AB10000000000000000A0005 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				AB10000000000000000A000C /* VisualWorksWidget */,
+			);
+			name = VisualWorksWidget;
+			packageProductDependencies = (
+			);
+			productName = VisualWorksWidget;
+			productReference = AB10000000000000000A0002 /* VisualWorksWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		24E86A9A2FBA589900306503 /* VisualWorksTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 24E86AB22FBA589900306503 /* Build configuration list for PBXNativeTarget "VisualWorksTests" */;
+			buildPhases = (
+				24E86A972FBA589900306503 /* Sources */,
+				24E86A982FBA589900306503 /* Frameworks */,
+				24E86A992FBA589900306503 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				24E86A9D2FBA589900306503 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				24E86A9E2FBA589900306503 /* VisualWorksTests */,
+			);
+			name = VisualWorksTests;
+			packageProductDependencies = (
+			);
+			productName = VisualWorksTests;
+			productReference = 24E86A9B2FBA589900306503 /* VisualWorksTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		24E86AA42FBA589900306503 /* VisualWorksUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 24E86AB52FBA589900306503 /* Build configuration list for PBXNativeTarget "VisualWorksUITests" */;
+			buildPhases = (
+				24E86AA12FBA589900306503 /* Sources */,
+				24E86AA22FBA589900306503 /* Frameworks */,
+				24E86AA32FBA589900306503 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				24E86AA72FBA589900306503 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				24E86AA82FBA589900306503 /* VisualWorksUITests */,
+			);
+			name = VisualWorksUITests;
+			packageProductDependencies = (
+			);
+			productName = VisualWorksUITests;
+			productReference = 24E86AA52FBA589900306503 /* VisualWorksUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		24E86A842FBA589800306503 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2640;
+				LastUpgradeCheck = 2640;
+				TargetAttributes = {
+					24E86A8B2FBA589800306503 = {
+						CreatedOnToolsVersion = 26.4.1;
+					};
+					24E86A9A2FBA589900306503 = {
+						CreatedOnToolsVersion = 26.4.1;
+						TestTargetID = 24E86A8B2FBA589800306503;
+					};
+					24E86AA42FBA589900306503 = {
+						CreatedOnToolsVersion = 26.4.1;
+						TestTargetID = 24E86A8B2FBA589800306503;
+					};
+					AB10000000000000000A0001 = {
+						CreatedOnToolsVersion = 26.4.1;
+					};
+				};
+			};
+			buildConfigurationList = 24E86A872FBA589800306503 /* Build configuration list for PBXProject "VisualWorks" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 24E86A832FBA589800306503;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 24E86A8D2FBA589800306503 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				24E86A8B2FBA589800306503 /* VisualWorks */,
+				AB10000000000000000A0001 /* VisualWorksWidget */,
+				24E86A9A2FBA589900306503 /* VisualWorksTests */,
+				24E86AA42FBA589900306503 /* VisualWorksUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		24E86A8A2FBA589800306503 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		24E86A992FBA589900306503 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		24E86AA32FBA589900306503 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AB10000000000000000A0005 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		24E86A882FBA589800306503 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AFDF499FA3F9CC1C00D3107F /* DCGAN.mlpackage in Sources */,
+				19B64193BAC04B465FBFAF8D /* RealESRGAN.mlpackage in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		24E86A972FBA589900306503 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		24E86AA12FBA589900306503 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AB10000000000000000A0003 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AB10000000000000000A0008 /* DCGAN.mlpackage in Sources */,
+				AB10000000000000000A0009 /* RealESRGAN.mlpackage in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		24E86A9D2FBA589900306503 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 24E86A8B2FBA589800306503 /* VisualWorks */;
+			targetProxy = 24E86A9C2FBA589900306503 /* PBXContainerItemProxy */;
+		};
+		24E86AA72FBA589900306503 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 24E86A8B2FBA589800306503 /* VisualWorks */;
+			targetProxy = 24E86AA62FBA589900306503 /* PBXContainerItemProxy */;
+		};
+		AB10000000000000000A0007 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AB10000000000000000A0001 /* VisualWorksWidget */;
+			targetProxy = AB10000000000000000A0006 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		24E86AAD2FBA589900306503 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		24E86AAE2FBA589900306503 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		24E86AB02FBA589900306503 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "Save the painting you choose to your photo library.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.VisualWorks;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		24E86AB12FBA589900306503 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "Save the painting you choose to your photo library.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.VisualWorks;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		24E86AB32FBA589900306503 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "Save the painting you choose to your photo library.";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.VisualWorksTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/VisualWorks.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/VisualWorks";
+			};
+			name = Debug;
+		};
+		24E86AB42FBA589900306503 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "Save the painting you choose to your photo library.";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.VisualWorksTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/VisualWorks.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/VisualWorks";
+			};
+			name = Release;
+		};
+		24E86AB62FBA589900306503 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "Save the painting you choose to your photo library.";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.VisualWorksUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = VisualWorks;
+			};
+			name = Debug;
+		};
+		24E86AB72FBA589900306503 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "Save the painting you choose to your photo library.";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.VisualWorksUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = VisualWorks;
+			};
+			name = Release;
+		};
+		AB10000000000000000A000D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = VisualWorksWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "VisualWorks Widget";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.VisualWorks.VisualWorksWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		AB10000000000000000A000E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = VisualWorksWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "VisualWorks Widget";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.VisualWorks.VisualWorksWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		24E86A872FBA589800306503 /* Build configuration list for PBXProject "VisualWorks" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				24E86AAD2FBA589900306503 /* Debug */,
+				24E86AAE2FBA589900306503 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		24E86AAF2FBA589900306503 /* Build configuration list for PBXNativeTarget "VisualWorks" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				24E86AB02FBA589900306503 /* Debug */,
+				24E86AB12FBA589900306503 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		24E86AB22FBA589900306503 /* Build configuration list for PBXNativeTarget "VisualWorksTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				24E86AB32FBA589900306503 /* Debug */,
+				24E86AB42FBA589900306503 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		24E86AB52FBA589900306503 /* Build configuration list for PBXNativeTarget "VisualWorksUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				24E86AB62FBA589900306503 /* Debug */,
+				24E86AB72FBA589900306503 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AB10000000000000000A000F /* Build configuration list for PBXNativeTarget "VisualWorksWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AB10000000000000000A000D /* Debug */,
+				AB10000000000000000A000E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 24E86A842FBA589800306503 /* Project object */;
+}

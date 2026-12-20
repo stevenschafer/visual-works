@@ -1,0 +1,17 @@
+.DS_Store
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+*.xcresult
+*.xcarchive
+*.mlmodelc/
+.env*
+*.mobileprovision
+*.p12
+*.pem
+*.key
+*.p8
+*.pth
+*.ipynb
+.claude/
